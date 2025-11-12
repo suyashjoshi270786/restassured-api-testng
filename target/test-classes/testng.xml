@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="API Suite">
+    <test name="All tests">
+        <!-- Use EITHER packages OR classes -->
+
+        <!-- If your tests are in package com.restassured.demo.tests -->
+        <packages>
+            <package name="com.restassured.demo.tests"/>
+        </packages>
+
+        <!-- OR, if you prefer to list classes explicitly:
+        <classes>
+          <class name="com.restassured.demo.tests.AddPlaceAPITest"/>
+        </classes>
+        -->
+    </test>
+</suite>
