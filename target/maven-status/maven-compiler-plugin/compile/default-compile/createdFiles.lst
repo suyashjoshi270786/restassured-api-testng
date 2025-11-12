@@ -1,0 +1,3 @@
+com\restassured\demo\models\AddPlaceRequest.class
+com\restassured\demo\models\AddPlaceResponse.class
+com\restassured\demo\models\Location.class
