@@ -16,6 +16,7 @@ import java.util.List;
 import static io.restassured.RestAssured.*;
 
 public class AddPlaceAPITest {
+    public static String placeID;
 
     @Test
     public void AddPlace() {
@@ -45,7 +46,7 @@ public class AddPlaceAPITest {
                 .body(AddReq).when().post("maps/api/place/add/json")
                 .then().statusCode(200).extract().response()
                 .as(AddPlaceResponse.class);
-        String placeID = res.getPlace_id();
+        placeID = res.getPlace_id();
         String Status = res.getStatus();
         String Scope = res.getScope();
         String Id = res.getId();

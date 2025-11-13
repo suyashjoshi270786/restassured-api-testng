@@ -92,7 +92,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">1 method,   1 passed</span>
+                    <span class="method-stats">2 methods,   2 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -104,6 +104,11 @@
                       <span>
                         <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-API_Suite" title="com.restassured.demo.tests.AddPlaceAPITest" class="method navigator-link" hash-for-method="AddPlace">AddPlace</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="com.restassured.demo.tests.GetPlaceAPITest" class="method navigator-link" hash-for-method="GetPlaceAPI">GetPlaceAPI</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-API_Suite -->
@@ -118,6 +123,21 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-API_Suite" class="panel API_Suite">
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.restassured.demo.tests.GetPlaceAPITest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="GetPlaceAPI">
+                  </a> <!-- GetPlaceAPI -->
+                  <span class="method-name">GetPlaceAPI</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
           <div class="suite-API_Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -149,6 +169,7 @@
     &lt;/packages&gt;
     &lt;classes&gt;
       &lt;class name=&quot;com.restassured.demo.tests.AddPlaceAPITest&quot;/&gt;
+      &lt;class name=&quot;com.restassured.demo.tests.GetPlaceAPITest&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- All tests --&gt;
 &lt;/suite&gt; &lt;!-- API Suite --&gt;
@@ -162,7 +183,7 @@
           <div class="main-panel-content rounded-window-bottom">
             <ul>
               <li>
-                <span class="test-name">All tests (1 class)</span>
+                <span class="test-name">All tests (2 classes)</span>
               </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -188,16 +209,20 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(1);
+data.addRows(2);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'AddPlace')
 data.setCell(0, 2, 'com.restassured.demo.tests.AddPlaceAPITest')
-data.setCell(0, 3, 3903);
+data.setCell(0, 3, 3020);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'GetPlaceAPI')
+data.setCell(1, 2, 'com.restassured.demo.tests.GetPlaceAPITest')
+data.setCell(1, 3, 1620);
 window.suiteTableData['API_Suite']= { tableData: data, tableDiv: 'times-div-API_Suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 3 seconds</span>
+              <span class="suite-total-time">Total running time: 4 seconds</span>
               <div id="times-div-API_Suite">
               </div> <!-- times-div-API_Suite -->
             </div> <!-- times-div -->
@@ -227,6 +252,13 @@ return data;
               <div class="test-method">
                 <span class="method-name">AddPlace</span>
                 <span class="method-start">0 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.restassured.demo.tests.GetPlaceAPITest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">GetPlaceAPI</span>
+                <span class="method-start">3100 ms</span>
               </div> <!-- test-method -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
