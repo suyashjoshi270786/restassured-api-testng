@@ -1,5 +1,7 @@
-com\restassured\demo\models\AddPlaceRequest.class
-com\restassured\demo\models\AddPlaceResponse.class
 com\restassured\demo\models\ResponseLocation.class
-com\restassured\demo\models\GetPlaceResponse.class
 com\restassured\demo\models\Location.class
+com\restassured\demo\models\UpdatePlaceRequest.class
+com\restassured\demo\models\AddPlaceRequest.class
+com\restassured\demo\models\UpdatePlaceResponse.class
+com\restassured\demo\models\AddPlaceResponse.class
+com\restassured\demo\models\GetPlaceResponse.class

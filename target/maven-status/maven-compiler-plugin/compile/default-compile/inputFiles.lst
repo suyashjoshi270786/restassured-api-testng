@@ -3,3 +3,5 @@ C:\Users\02194T744\IdeaProjects\restassured-api-testng\restassured-api-testng1\s
 C:\Users\02194T744\IdeaProjects\restassured-api-testng\restassured-api-testng1\src\main\java\com\restassured\demo\models\GetPlaceResponse.java
 C:\Users\02194T744\IdeaProjects\restassured-api-testng\restassured-api-testng1\src\main\java\com\restassured\demo\models\Location.java
 C:\Users\02194T744\IdeaProjects\restassured-api-testng\restassured-api-testng1\src\main\java\com\restassured\demo\models\ResponseLocation.java
+C:\Users\02194T744\IdeaProjects\restassured-api-testng\restassured-api-testng1\src\main\java\com\restassured\demo\models\UpdatePlaceRequest.java
+C:\Users\02194T744\IdeaProjects\restassured-api-testng\restassured-api-testng1\src\main\java\com\restassured\demo\models\UpdatePlaceResponse.java
