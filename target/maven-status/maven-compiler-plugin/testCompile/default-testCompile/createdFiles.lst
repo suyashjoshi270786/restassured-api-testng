@@ -1,2 +1,3 @@
-com\restassured\demo\tests\AddPlaceAPITest.class
 com\restassured\demo\tests\GetPlaceAPITest.class
+com\restassured\demo\tests\UpdatePlaceAPITest.class
+com\restassured\demo\tests\AddPlaceAPITest.class
